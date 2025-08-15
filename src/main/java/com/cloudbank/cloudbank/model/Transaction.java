@@ -41,7 +41,7 @@ public class Transaction {
     @Enumerated(EnumType.STRING)
     private TransactionStatus status;
 
-    public void setStatus(TransactionStatus success) {
-        throw new UnsupportedOperationException("Unimplemented method 'setStatus'");
+    public void setStatus(TransactionStatus status) {
+        this.status = status;
     }
 }
